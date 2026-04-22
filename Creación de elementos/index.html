@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creación de elementos</title>
+</head>
+
+<body>
+    <h1>Lista jugadores Real Madrid</h1>
+    <button id="boton">Cargar lista jugadores</button>
+    <ol id="lista-jugadores">
+
+    </ol>
+    <script>
+        document.getElementById("boton").addEventListener("click",cargarLista);
+        function cargarLista(){
+            document.getElementById ("lista-jugadores").innerHTML="";
+            let jugadores = ["MBappé","Butragueño","Raúl","Zidane","Ronaldo"]
+            for (let i=0; i<jugadores.length; i++){
+                let nuevoLi = document.createElement ("li");
+                nuevoLi.innerHTML=jugadores[i];
+                nuevoLi.setAttribute("style", "color:purple")
+                document.getElementById ("lista-jugadores").appendChild(nuevoLi)
+            }
+        }
+
+    </script>
+</body>
+</html>

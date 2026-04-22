@@ -1,0 +1,14 @@
+{
+    "codigo":"c01",
+    "datos:propietario":{
+        "id":1,
+        "nomlbre": "Andrés Gutiérrez González",
+        "dirección": "Norte, 8",
+        "población": "Alcázar de San Juan"
+    },
+    "distribuidor de": ["Renault", "Seat", "Kia"],
+    "vehículos": [{"marca": "Seat", "modelo": "Ibiza", "combustible": "gasolina", "precio": 14000},
+                    {"marca": "Kia", "modelo": "Ceed", "combustible": "diésel", "precio": 16000},
+                    {"marca": "Renault", "modelo": "Clio", "combustible": "diésel", "precio": 18000}]
+
+}
